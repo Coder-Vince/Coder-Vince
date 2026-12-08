@@ -10,6 +10,11 @@ Today I build data tools and trading applications, from problem framing to worki
 - **TokenArb Monitor**: a live dashboard tracking price gaps on tokenized US stocks across four venues.
 - **Carbulux**: an automated fuel price alert service for Luxembourg, live on Telegram and Facebook.
 - **Trader behaviour analysis**: a Python notebook profiling client trading patterns to support internalisation vs. hedging decisions.
+- **[Rumahi Hypnosis](https://rumahi.life)**: website and blog for a hypnosis practice, built with Next.js and deployed on Vercel.
+
+### Currently working on
+
+On-chain analytics for Hyperliquid: tracking how different groups of wallets are positioned, in real time.
 
 ### Stack
 
@@ -18,5 +23,9 @@ Python (Pandas, NumPy) · TypeScript / React · Node.js · SQL · MongoDB
 ### Languages
 
 French · English · Italian
+
+### Contact
+
+[vince@tuscanhill.io](mailto:vince@tuscanhill.io)
 
 Open to roles and missions in Luxembourg, Malta or remote (EU).
