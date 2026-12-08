@@ -7,7 +7,7 @@ Today I build data tools and trading applications, from problem framing to worki
 ### What I've built
 
 - **UpDn**: a real-time trading terminal for Bitcoin prediction markets, with a fair-value model and volatility cones.
-- **[TokenArb Monitor](https://token-arb-monitor.vercel.app)**: a live dashboard tracking price gaps on tokenized US stocks across four venues.
+- **[TokenArb Monitor](https://token-arb-monitor.vercel.app)**: a live dashboard tracking price gaps on tokenized US stocks (xStocks and Ondo) across Kraken, Bybit and Jupiter.
 - **[Carbulux](https://t.me/prixcarbulux)**: an automated fuel price alert service for Luxembourg, live on Telegram and Facebook.
 - **[Trader behaviour analysis](https://github.com/Coder-Vince/trader-behaviour-analysis)**: a Python notebook profiling client trading patterns to support internalisation vs. hedging decisions.
 - **[Rumahi Hypnosis](https://rumahi.life)**: website and blog for a hypnosis practice, built with Next.js and deployed on Vercel.
