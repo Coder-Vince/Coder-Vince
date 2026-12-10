@@ -15,7 +15,7 @@ Today I build data tools and trading applications, from problem framing to worki
 
 ### Stack
 
-Python (Pandas, NumPy) · TypeScript / React · Node.js · SQL · MongoDB
+Python (Pandas, NumPy, FastAPI) · TypeScript / React · Node.js · SQL (PostgreSQL) · MongoDB · Docker
 
 ### Languages
 
