@@ -7,7 +7,7 @@ Today I build data tools and trading applications, from problem framing to worki
 ### What I've built
 
 - **[HLBookViewer](https://github.com/Coder-Vince/HLBookViewer)**: on-chain analytics for Hyperliquid, showing live how winning and losing trader cohorts are positioned on BTC.
-- **[UpDn](https://github.com/Coder-Vince/updn-case-study)**: a live trading terminal for Bitcoin prediction markets, with a fair-value model, volatility cones and one-click order execution.
+- **[UpDn](https://github.com/Coder-Vince/updn-case-study)**: a live Web3 trading terminal for Bitcoin prediction markets, with a fair-value model, volatility cones and one-click order execution.
 - **[TokenArb Monitor](https://token-arb-monitor.vercel.app)**: a live dashboard tracking price gaps on tokenized US stocks (xStocks and Ondo) across Kraken, Bybit and Jupiter.
 - **[Carbulux](https://t.me/prixcarbulux)**: an automated fuel price alert service for Luxembourg, live on Telegram and Facebook.
 - **[Trader behaviour analysis](https://github.com/Coder-Vince/trader-behaviour-analysis)**: a Python notebook profiling client trading patterns to support internalisation vs. hedging decisions.
@@ -15,7 +15,7 @@ Today I build data tools and trading applications, from problem framing to worki
 
 ### Stack
 
-Python (Pandas, NumPy, FastAPI) · TypeScript / React · Node.js · SQL (PostgreSQL) · MongoDB · Docker
+Python (Pandas, NumPy, FastAPI) · TypeScript / React · Node.js · SQL (PostgreSQL) · MongoDB · Docker · Web3 (wallets, on-chain data and settlement)
 
 ### Languages
 
