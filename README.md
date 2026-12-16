@@ -1,12 +1,12 @@
 ## Hi, I'm Vince. I build products.
 
-Good decisions rest on three things: the right data, accurate data, and speed of delivery. Every product I build starts from those three.
-
 Twelve years in trading and operations at small firms and start-ups, across FX, equities and digital assets, taught me to understand a business from the inside and to solve problems with few resources. Coding became my way of solving them.
 
 I started when a project of my own outgrew Excel, and never stopped: first self-taught in Python, building dashboards and tools, then a full-stack bootcamp (Le Reacteur), and today complete products built with AI coding assistants.
 
-My approach: I frame the problem, choose the architecture and the stack, direct the work and verify the result on live systems. My projects cover the whole chain: collecting live data through APIs and WebSockets, analysing it, modelling it and delivering it in real time.
+My approach: I frame the problem, choose the architecture and the stack, direct the work and verify the result on live systems.
+
+My projects cover the whole chain: collecting live data through APIs and WebSockets, analysing it, modelling it and delivering it in real time. I build them on three principles: data selection, data accuracy and speed of delivery. These are the three pillars of good decision-making.
 
 My home stack is Python, TypeScript and Node.js. I wrote them by hand from 2019, with AI as a helper in the later years. Since early 2026 I direct AI to write the code, so the stack is no longer a limit: each product is engineered with the technology it needs.
 
